@@ -1,5 +1,8 @@
 # Relatório, rodada 2: TV, rosto, braços e gestos, espelhamento (23/Dez/2026)
 
+> **Leia junto:** `RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md` corrige pontos deste relatório (lei, BTV, stick,
+> patentes, Cast) depois da conferência nas fontes originais. Onde os dois discordarem, vale a rodada 3.
+
 Segunda pesquisa do Motor CamTV. Completa o relatório de 19/Nov/2026 (`RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`), sem
 repetir o que ele já decidiu. Pedido do dono: pesquisa extensa sobre TV, reconhecer movimento pela câmera (rosto, braços) e
 espelhar coisas na TV.
