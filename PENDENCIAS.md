@@ -5,7 +5,8 @@ Item novo entra no fim, com o próximo número (números não mudam nem são rea
 **Situações:** 🟡 aberta · 🔵 em andamento · ⏸ aguardando decisão do dono · ✅ feita (com a versão)
 
 As seções citadas são do relatório `docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`. "Rodada 2" é o
-relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
+relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`. "Rodada 3" é
+`docs/RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md` (kit de testes, guia da TV e correções; onde discordar da rodada 2, vale a 3).
 
 | # | Pendência | Origem | Situação |
 |---|---|---|---|
@@ -36,9 +37,15 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 | 25 | **Atualizar o MediaPipe de 0.10.14 para 1.5.0 com cuidado:** sempre passar o caminho da nossa cópia (a 1.5.0 busca no servidor do Google se não passar); ler o que a "estrutura de registro" da 1.0.0 faz; retestar o segundo plano (worker) | Rodada 2, seção 7.1 | 🟡 aberta (entra no #4) |
 | 26 | **Escolher o modo mais rápido ao abrir** (com ou sem placa gráfica, 2 s cada) e descer de degrau quando o celular esquentar | Rodada 2, seção 7.2 | 🟡 aberta (entra no #4) |
 | 27 | **Decisões do dono que a rodada 2 levantou:** (a) comprar ou não um stick Google TV (cerca de R$ 510 a 684) para servir de "cérebro" da TV; (b) tirar a caixa BTV da rede da casa; (c) conferir com advogado o aviso aos pais e as obrigações do ECA Digital; (d) conferir as duas patentes de contagem antes de produto comercial | Rodada 2, seções 4, 6.7 e 9.3 | ⏸ aguardando o dono |
+| 28 | **Regra do motor: barrar as métricas da biblioteca de visão.** Toda página que carrega `corpo`, `maos` ou `rosto` leva `connect-src` sem `odml.pa.googleapis.com`, e um teste automático confere que nenhum pedido sai. Medido: a biblioteca tenta enviar cerca de 90 bytes por minuto; os seis jogos atuais já barram | Rodada 3, seção 2 | ⏸ aguardando o dono |
+| 29 | **Descanso de tela da TV:** a página não consegue impedir (LG). O módulo `tv` precisa de um jeito (vídeo de fundo em tela cheia, ou aviso). Medir o tempo com o kit | Rodada 3, seção 3 | 🟡 aberta (depende do #30) |
+| 30 | **Rodar o kit de testes na TV e no S24** (`FeatureTesting/camtv-fase0/`, roteiro no README de lá) e colar o resultado na conversa. A página da fase 0 (itens 2 e 17) está escrita, publicada e ensaiada em laboratório | Rodada 3, seção 1 | ⏸ aguardando o dono |
+| 31 | **Corrigir no texto para os pais e no checklist de lei** o que a rodada 3 corrigiu: não há presunção no decreto; serviço de baixo risco não precisa aferir idade; art. 22 fala de publicidade | Rodada 3, seção 4 | 🟡 aberta |
 
 ## Histórico das entregas
 
+- **23/Dez/2026 (segunda entrega):** kit de testes da fase 0 publicado em `FeatureTesting/camtv-fase0/` e ensaiado; rodada 3
+  com o guia prático da TV, o achado das métricas da biblioteca de visão e as correções da rodada 2; itens 28 a 31.
 - **23/Dez/2026:** rodada 2 de pesquisa (TV, rosto, braços e gestos, espelhamento, uso de IA, mercado e lei), com testes de
   laboratório num Chromium 79. Relatório e material em `docs/`. Pendências 17 a 27 novas. Nenhum código do motor.
 - **19/Nov/2026:** o dono aprovou a proposta (fecha o #1) e o merge da documentação na `main`.
