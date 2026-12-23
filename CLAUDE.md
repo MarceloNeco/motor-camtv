@@ -3,6 +3,7 @@
 - **O que é:** o motor de câmera e TV da SolverONE. Lê o corpo e as mãos pela câmera do celular e faz o celular
   conversar com uma TV (segunda tela, celular como controle). Não pertence a nenhum app: cada app é **cliente**.
   Comece pelo `ARQUITETURA.md` e por `docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`.
+  A segunda pesquisa (23/Dez/2026) está em `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 - **Estado em 19/Nov/2026:** só documentação. **Nenhum código do motor existe.** A estrutura de pastas e a interface
   do `ARQUITETURA.md` foram **aprovadas pelo dono em 19/Nov/2026**. Próximo passo: `PENDENCIAS.md` #2.
 - O dono (Marcelo) não é desenvolvedor: responda em português simples, passo a passo.

@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><title>tv</title></head><body><canvas id="c" width="1920" height="1080"></canvas><script>
+// "TV side", written in ES5 on purpose. Receives pose packets by relay WebSocket and by WebRTC data channel, echoes sequence numbers back.
+var R={ua:navigator.userAgent,ws:{open:false,recv:0,bytes:0},rtc:{api:typeof RTCPeerConnection,state:'none',open:false,recv:0,err:null,munged:false,pair:null},draw:{frames:0}};
+var room=location.search.split('room=')[1]||'x', wsUrl='ws://'+location.host+'/?room='+room;
+var ws=new WebSocket(wsUrl); ws.binaryType='arraybuffer'; var pc=null, dc=null, last=null;
+function sig(o){ws.send(JSON.stringify(o));}
+ws.onopen=function(){R.ws.open=true; sig({t:'tv-ready'});};
+ws.onmessage=function(e){
+  if(typeof e.data!=='string'){ R.ws.recv++; R.ws.bytes+=e.data.byteLength; last=e.data; var v=new DataView(e.data); var back=new ArrayBuffer(6); new DataView(back).setUint16(0,v.getUint16(0)); new DataView(back).setUint32(2,v.getUint32(2)); ws.send(back); return; }
+  var m=JSON.parse(e.data);
+  if(m.t==='offer') answer(m.sdp,false);
+  if(m.t==='ice'&&pc&&m.c){ pc.addIceCandidate(m.c)['catch'](function(er){R.rtc.err='ice:'+er.message;}); }
+  if(m.t==='report'){ if(pc&&pc.getStats){ pc.getStats().then(function(st){ st.forEach(function(s){ if(s.type==='candidate-pair'&&s.nominated&&s.state==='succeeded'){ R.rtc.pair={local:s.localCandidateId,remote:s.remoteCandidateId}; } }); post(); }); } else post(); }
+};
+function post(){ var x=new XMLHttpRequest(); x.open('POST','/report'); x.send(JSON.stringify({who:'tv',room:room,R:R})); }
+function answer(sdp,munged){
+  try{
+    pc=new RTCPeerConnection({iceServers:[]});
+    pc.onicecandidate=function(e){ if(e.candidate) sig({t:'ice',from:'tv',c:e.candidate}); };
+    pc.oniceconnectionstatechange=function(){R.rtc.state=pc.iceConnectionState;};
+    pc.ondatachannel=function(e){ dc=e.channel; dc.binaryType='arraybuffer'; dc.onopen=function(){R.rtc.open=true;}; dc.onmessage=function(ev){ R.rtc.recv++; last=ev.data; var v=new DataView(ev.data); var back=new ArrayBuffer(6); new DataView(back).setUint16(0,v.getUint16(0)); new DataView(back).setUint32(2,v.getUint32(2)); try{dc.send(back);}catch(x){} }; };
+    pc.setRemoteDescription({type:'offer',sdp:sdp}).then(function(){return pc.createAnswer();}).then(function(a){return pc.setLocalDescription(a);}).then(function(){ sig({t:'answer',sdp:pc.localDescription.sdp}); })
+    ['catch'](function(er){ R.rtc.err=(R.rtc.err||'')+' | '+er.message; if(!munged){ R.rtc.munged=true; answer(sdp.replace(/a=extmap-allow-mixed\r\n/g,''),true); } });
+  }catch(er){ R.rtc.err='ctor:'+er.message; }
+}
+// draw a skeleton from the last packet (33 points x,y,z int16 + 33 vis) just to count frames
+var ctx=document.getElementById('c').getContext('2d');
+function frame(){ R.draw.frames++; ctx.fillStyle='#102'; ctx.fillRect(0,0,1920,1080); if(last&&last.byteLength>=237){ var v=new DataView(last); ctx.fillStyle='#fff'; for(var i=0;i<33;i++){ var x=v.getInt16(6+i*6)/10000*1920, y=v.getInt16(8+i*6)/10000*1080; ctx.beginPath(); ctx.arc(x,y,8,0,6.283); ctx.fill(); } } requestAnimationFrame(frame); }
+requestAnimationFrame(frame);
+</script></body></html>

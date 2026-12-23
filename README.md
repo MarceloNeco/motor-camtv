@@ -11,6 +11,7 @@ uma segunda tela. Não pertence a nenhum app. Cada app (RiseONE, Bolinho de Chuv
 | O que existe | Onde |
 |---|---|
 | A pesquisa completa (viabilidade, motores de pose, limites da TV LG, pareamento, lógica de jogo e exercício, plano) | [`docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`](docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md) |
+| A segunda pesquisa (rosto, braços e gestos, espelhamento, aparelhos de TV, uso de IA, mercado e lei), com testes de laboratório | [`docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`](docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md) |
 | A proposta de arquitetura, de pastas e de interface | [`ARQUITETURA.md`](ARQUITETURA.md) |
 | O que falta decidir e fazer | [`PENDENCIAS.md`](PENDENCIAS.md) |
 | De quem são as ideias e bibliotecas | [`CREDITOS.md`](CREDITOS.md) |

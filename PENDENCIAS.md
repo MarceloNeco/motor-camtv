@@ -4,7 +4,8 @@ Item novo entra no fim, com o próximo número (números não mudam nem são rea
 
 **Situações:** 🟡 aberta · 🔵 em andamento · ⏸ aguardando decisão do dono · ✅ feita (com a versão)
 
-As seções citadas são do relatório `docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`.
+As seções citadas são do relatório `docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`. "Rodada 2" é o
+relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 
 | # | Pendência | Origem | Situação |
 |---|---|---|---|
@@ -24,9 +25,22 @@ As seções citadas são do relatório `docs/RELATORIO-motor-de-pose-TV-LG-2026-
 | 14 | **Privacidade:** texto do aviso antes da câmera (PT, EN, ES), indicador de câmera ligada, e validação com advogado antes de qualquer coleta, em especial nos apps infantis | Pesquisa, seção 10 | ⏸ aguardando o dono |
 | 15 | **SignDETR:** se um dia formos copiar código de lá, confirmar a licença com o autor (o README diz MIT, mas não há arquivo de licença). Hoje só a ideia do "modo ensinar" é aproveitada | Pesquisa, seção 11 | 🟡 aberta (baixa prioridade) |
 | 16 | **Publicação:** decidir quando este repositório passa a ser servido em `solverone.com.br/motor-camtv/` e cadastrar o motor no RootifyONE, no ArchONE e no EaglePlanONE | Sincronia de 19/Nov/2026 | ⏸ aguardando o dono |
+| 17 | **Fase 0 revista:** a lista de testes na TV e no S24 ficou mais curta e mais certeira (10 itens). Substitui as 12 perguntas do #2 quando a página for escrita | Rodada 2, seção 10 | 🟡 aberta (junto com o #2) |
+| 18 | **Teste automático do lado da TV no Chromium 79:** todo arquivo de `sala`, `tv`, `desenho` e das cascas roda num Chromium 79 e acusa erro de sintaxe (uma `?.` de biblioteca de terceiros derruba a página). Material em `docs/laboratorio-2026-12-23/` | Rodada 2, seção 2 | ⏸ aguardando o dono (proposta) |
+| 19 | **Avisar a conversa do `kids`:** `libs/supabase.js` não carrega no Chromium 79 (erro de sintaxe), então a sala da Bagunçolândia e da Dança na Sala não funciona na TV de 2021. Causa certa da pendência 60 de lá; conserto barato | Rodada 2, seção 2.2 | 🟡 aberta (recado para o repositório `kids`) |
+| 20 | **Avisar a conversa do `motor-pixel`:** os exemplos usam `await` solto no topo do módulo, que o Chromium 79 não aceita. Se o motor de desenho for usado na TV de 2021, o exemplo precisa de outra forma de carregar | Rodada 2, seção 2.2 | 🟡 aberta (recado para o repositório `motor-pixel`) |
+| 21 | **Retransmissor próprio (Cloudflare, plano grátis) como cano de reserva:** 1 sala = 1 objeto, cerca de 18 h de sala por dia de graça. Bilhete curto assinado, pacotes de tamanho fixo, confirmação na TV. Fecha a dúvida do #8 | Rodada 2, seções 3.4 e 3.5 | ⏸ aguardando o dono (integração nova: regra zero) |
+| 22 | **Módulo `rosto`:** expressões (boca, sorriso, piscar, sobrancelha) e posição da cabeça como controle de jogo; maquiagem e cor de cabelo por cima (Purpurina, Peluqueria). Sem identidade, sem idade, sem emoção | Rodada 2, seção 5 | ⏸ aguardando o dono (módulo novo na estrutura aprovada) |
+| 23 | **Movimentos de jogo e "modo energia":** a tabela de 17 movimentos (andar no lugar, pular, agachar, palma, girar, estátua...) e a queda para energia de movimento quando os pontos estão ruins. Números só valem depois de afinados com gravações | Rodada 2, seções 6.2 e 6.3 | ⏸ aguardando o dono (proposta) |
+| 24 | **Ferramentas de teste antes da lógica:** gerador de pontos sintéticos, reprodutor em Node com relógio falso e teste de navegador com câmera falsa | Rodada 2, seção 8.4 | ⏸ aguardando o dono (proposta) |
+| 25 | **Atualizar o MediaPipe de 0.10.14 para 1.5.0 com cuidado:** sempre passar o caminho da nossa cópia (a 1.5.0 busca no servidor do Google se não passar); ler o que a "estrutura de registro" da 1.0.0 faz; retestar o segundo plano (worker) | Rodada 2, seção 7.1 | 🟡 aberta (entra no #4) |
+| 26 | **Escolher o modo mais rápido ao abrir** (com ou sem placa gráfica, 2 s cada) e descer de degrau quando o celular esquentar | Rodada 2, seção 7.2 | 🟡 aberta (entra no #4) |
+| 27 | **Decisões do dono que a rodada 2 levantou:** (a) comprar ou não um stick Google TV (cerca de R$ 510 a 684) para servir de "cérebro" da TV; (b) tirar a caixa BTV da rede da casa; (c) conferir com advogado o aviso aos pais e as obrigações do ECA Digital; (d) conferir as duas patentes de contagem antes de produto comercial | Rodada 2, seções 4, 6.7 e 9.3 | ⏸ aguardando o dono |
 
 ## Histórico das entregas
 
+- **23/Dez/2026:** rodada 2 de pesquisa (TV, rosto, braços e gestos, espelhamento, uso de IA, mercado e lei), com testes de
+  laboratório num Chromium 79. Relatório e material em `docs/`. Pendências 17 a 27 novas. Nenhum código do motor.
 - **19/Nov/2026:** o dono aprovou a proposta (fecha o #1) e o merge da documentação na `main`.
 - **19/Nov/2026:** pesquisa concluída e documentação inicial (README, ARQUITETURA, PENDENCIAS, CREDITOS, CLAUDE e o
   relatório em `docs/`), na branch `claude/great-ritchie-m2yprb`. Nenhum código do motor.
