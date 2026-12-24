@@ -7,6 +7,7 @@ Item novo entra no fim, com o próximo número (números não mudam nem são rea
 As seções citadas são do relatório `docs/RELATORIO-motor-de-pose-TV-LG-2026-11-19.md`. "Rodada 2" é o
 relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`. "Rodada 3" é
 `docs/RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md` (kit de testes, guia da TV e correções; onde discordar da rodada 2, vale a 3).
+"Rodada 4" é `docs/RODADA-4-movimentos-salas-e-correcoes-2026-12-24.md` (movimentos medidos, conserto das salas, correções; vale sobre a 3).
 
 | # | Pendência | Origem | Situação |
 |---|---|---|---|
@@ -41,8 +42,15 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 | 29 | **Descanso de tela da TV:** a página não consegue impedir (LG). O módulo `tv` precisa de um jeito (vídeo de fundo em tela cheia, ou aviso). Medir o tempo com o kit | Rodada 3, seção 3 | 🟡 aberta (depende do #30) |
 | 30 | **Rodar o kit de testes na TV e no S24** (`FeatureTesting/camtv-fase0/`, roteiro no README de lá) e colar o resultado na conversa. A página da fase 0 (itens 2 e 17) está escrita, publicada e ensaiada em laboratório | Rodada 3, seção 1 | ⏸ aguardando o dono |
 | 31 | **Corrigir no texto para os pais e no checklist de lei** o que a rodada 3 corrigiu: não há presunção no decreto; serviço de baixo risco não precisa aferir idade; art. 22 fala de publicidade | Rodada 3, seção 4 | 🟡 aberta |
+| 32 | **Consertar as salas dos jogos na TV de 2021:** trocar `abrirServidor` do `sala-rede.js` do `kids` pela versão sem biblioteca (pronta e testada), reescrever o teste de lá e tirar `libs/supabase.js` das páginas. É trabalho da conversa do `kids` | Rodada 4, seção 3 | 🟡 aberta (proposta pronta) |
+| 33 | **Detectores de gesto do motor:** começar pelas regras medidas (régua pelo maior tronco recente, chão medido, pulo, agachar, joelho alto, braços para cima, energia com limite 1,0) e 15 leituras por segundo como piso | Rodada 4, seção 2 | 🟡 aberta |
+| 34 | **Contar repetições** pede outra técnica (picos do sinal com pequeno atraso); o detector ao vivo erra de 13 % a 55 % | Rodada 4, seção 2 | 🟡 aberta |
+| 35 | **Repetir a medição com criança e em casa**, com gravações de pontos feitas pelo kit; e fazer a versão em JavaScript do reprodutor (completa o item 24) | Rodada 4, seção 2 | 🟡 aberta |
 
 ## Histórico das entregas
+
+- **24/Dez/2026:** rodada 4: movimentos de jogo medidos em 48 gravações públicas, conserto das salas dos jogos para a TV de
+  2021 (proposta testada), métricas da biblioteca de visão abertas, correção da Samsung, kit 0.2.0 com rosto e mãos; itens 32 a 35.
 
 - **23/Dez/2026 (segunda entrega):** kit de testes da fase 0 publicado em `FeatureTesting/camtv-fase0/` e ensaiado; rodada 3
   com o guia prático da TV, o achado das métricas da biblioteca de visão e as correções da rodada 2; itens 28 a 31.
