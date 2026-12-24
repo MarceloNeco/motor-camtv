@@ -1,0 +1,182 @@
+sessões: 48 | desenvolvimento 12 | validação (não usadas para afinar) 36
+corpo visto em 97.8 % dos quadros (pior sessão 80.9 %)
+
+== VALIDAÇÃO, 30 leituras por segundo
+exercício                n   pulo  agach polich braços joelho energia
+good morning beginner   22    0.5    0.0    0.0    0.0    0.0    0.31
+air jump rope           18    9.4    0.0    0.0    0.0    0.0    1.46
+jumping jacks           14    4.9    0.0    0.0    4.5    0.0    2.41
+armcrosschest left      12    0.5    0.0    0.0    0.0    0.0    0.43
+toe touchers            12    1.4    0.0    0.0    0.0    0.0    0.33
+butt kickers            11    5.7    0.0    0.0    0.0    6.4    2.16
+armcrosschest right     11    0.7    0.0    0.0    0.4    0.0    0.43
+shoulder gators         10    0.5    0.0    0.0    0.0    0.0    0.31
+boxing squat punches     8    1.3    2.9    0.0    0.4    0.0    1.03
+mountain climbers        7    0.6    1.1    0.0    0.0    0.0    0.40
+standing kicks           7    1.6    0.0    0.0    0.0    9.1    1.58
+squat kicks              7    1.1    2.0    0.0    0.0    5.5    1.27
+high knees               6    3.8    0.0    0.0    0.0   12.7    1.71
+floor touches            6    7.1    4.6    0.0    0.0    0.0    1.51
+squat jumps              6    3.0    1.1    0.0    2.0    0.0    0.56
+quick feet               5    0.5    0.0    0.0    0.0    0.5    0.52
+pushups                  4    1.2    1.0    0.0    1.6    0.5    0.48
+quad stretch left        4    1.6    0.0    0.0    0.0    3.3    0.72
+quad stretch right       4    1.1    0.0    0.0    0.0    2.4    0.56
+plank taps               4    0.8    0.8    0.0    0.0    0.5    0.93
+lunge jumps              3    6.6    0.9    0.0    0.0    4.6    1.08
+walking lunges           3    2.2    0.5    0.0    0.0    0.6    0.41
+puddle jumps             2    4.4    0.3    0.5    2.7    4.3    1.32
+
+== VALIDAÇÃO, 15 leituras por segundo
+exercício                n   pulo  agach polich braços joelho energia
+good morning beginner   22    0.7    0.0    0.0    0.0    0.0    0.30
+air jump rope           18    9.3    0.0    0.0    0.0    0.0    1.54
+jumping jacks           14    4.7    0.0    0.0    4.5    0.0    2.37
+armcrosschest left      12    0.5    0.0    0.0    0.0    0.0    0.35
+toe touchers            12    1.2    0.0    0.0    0.0    0.0    0.32
+butt kickers            11    4.4    0.0    0.0    0.0    4.9    2.22
+armcrosschest right     11    0.6    0.0    0.0    0.4    0.0    0.36
+shoulder gators         10    0.7    0.0    0.0    0.0    0.0    0.29
+boxing squat punches     8    1.3    3.1    0.0    0.4    0.0    1.06
+mountain climbers        7    0.6    1.1    0.0    0.0    0.0    0.35
+standing kicks           7    1.6    0.0    0.0    0.0    9.1    1.58
+squat kicks              7    1.1    2.0    0.0    0.0    5.5    1.35
+high knees               6    3.0    0.0    0.0    0.0   11.9    1.82
+floor touches            6    6.4    4.6    0.0    0.0    0.0    1.55
+squat jumps              6    3.0    1.1    0.0    1.7    0.0    0.56
+quick feet               5    1.0    0.0    0.0    0.0    0.5    0.49
+pushups                  4    1.2    1.0    0.0    0.8    0.5    0.42
+quad stretch left        4    1.8    0.0    0.0    0.0    3.2    0.70
+quad stretch right       4    0.8    0.0    0.0    0.0    2.3    0.54
+plank taps               4    0.8    0.8    0.0    0.0    0.5    0.77
+lunge jumps              3    5.5    0.5    0.0    0.0    4.6    1.07
+walking lunges           3    1.7    0.5    0.0    0.0    0.6    0.43
+puddle jumps             2    4.4    0.3    0.0    1.9    4.3    1.28
+
+== VALIDAÇÃO, 10 leituras por segundo
+exercício                n   pulo  agach polich braços joelho energia
+good morning beginner   22    0.5    0.0    0.0    0.0    0.0    0.28
+air jump rope           18    8.4    0.0    0.0    0.0    0.0    1.52
+jumping jacks           14    4.5    0.0    0.0    4.0    0.0    2.30
+armcrosschest left      12    0.5    0.0    0.0    0.0    0.0    0.34
+toe touchers            12    1.4    0.0    0.0    0.0    0.0    0.26
+butt kickers            11    3.9    0.0    0.0    0.0    3.5    2.10
+armcrosschest right     11    0.4    0.0    0.0    0.4    0.0    0.31
+shoulder gators         10    0.7    0.0    0.0    0.0    0.0    0.27
+boxing squat punches     8    1.3    2.7    0.0    0.4    0.0    1.05
+mountain climbers        7    0.6    1.1    0.0    0.0    0.0    0.34
+standing kicks           7    1.2    0.0    0.0    0.0    9.1    1.68
+squat kicks              7    1.1    1.5    0.0    0.0    5.5    1.27
+high knees               6    2.5    0.0    0.0    0.0   11.6    1.71
+floor touches            6    5.9    4.4    0.0    0.0    0.0    1.50
+squat jumps              6    2.4    1.1    0.0    1.7    0.0    0.56
+quick feet               5    0.6    0.0    0.0    0.0    0.0    0.45
+pushups                  4    1.2    1.0    0.0    0.5    0.5    0.42
+quad stretch left        4    1.6    0.0    0.0    0.0    3.3    0.67
+quad stretch right       4    0.8    0.0    0.0    0.0    2.3    0.48
+plank taps               4    0.8    0.8    0.0    0.0    0.5    0.73
+lunge jumps              3    6.0    0.5    0.0    0.0    4.1    1.14
+walking lunges           3    1.7    0.5    0.0    0.0    0.6    0.42
+puddle jumps             2    4.1    0.3    0.0    2.2    3.5    1.23
+
+== TODAS, 30 leituras por segundo
+exercício                n   pulo  agach polich braços joelho energia
+jumping jacks           26    5.0    0.0    0.5    6.2    0.0    2.37
+good morning beginner   22    0.5    0.0    0.0    0.0    0.0    0.31
+air jump rope           18    9.4    0.0    0.0    0.0    0.0    1.46
+high knees              15    4.7    0.0    0.0    0.0   17.9    1.62
+pushups                 14    1.0    0.5    0.0    0.0    0.2    0.43
+butt kickers            14    4.5    0.0    0.0    0.0    2.1    2.15
+quad stretch left       13    1.1    0.0    0.0    0.0    1.0    0.58
+quad stretch right      13    1.1    0.0    0.0    0.0    0.6    0.52
+armcrosschest left      13    0.5    0.0    0.0    0.0    0.0    0.42
+armcrosschest right     12    0.8    0.0    0.0    0.4    0.0    0.43
+toe touchers            12    1.4    0.0    0.0    0.0    0.0    0.33
+shoulder gators         10    0.5    0.0    0.0    0.0    0.0    0.31
+squats                   9    1.0    2.5    0.0    0.0    0.0    0.42
+mountain climbers        8    0.8    1.0    0.0    0.0    0.0    0.40
+boxing squat punches     8    1.3    2.9    0.0    0.4    0.0    1.03
+standing kicks           7    1.6    0.0    0.0    0.0    9.1    1.58
+squat kicks              7    1.1    2.0    0.0    0.0    5.5    1.27
+floor touches            6    7.1    4.6    0.0    0.0    0.0    1.51
+squat jumps              6    3.0    1.1    0.0    2.0    0.0    0.56
+quick feet               5    0.5    0.0    0.0    0.0    0.5    0.52
+lunge jumps              4    5.3    1.4    0.0    0.0    2.5    0.82
+walking lunges           4    1.6    1.1    0.0    0.0    0.8    0.48
+plank taps               4    0.8    0.8    0.0    0.0    0.5    0.93
+puddle jumps             3    2.7    0.0    0.0    2.7    0.6    1.57
+
+== TODAS, 15 leituras por segundo
+exercício                n   pulo  agach polich braços joelho energia
+jumping jacks           26    5.1    0.0    0.3    5.7    0.0    2.40
+good morning beginner   22    0.7    0.0    0.0    0.0    0.0    0.30
+air jump rope           18    9.3    0.0    0.0    0.0    0.0    1.54
+high knees              15    3.6    0.0    0.0    0.0   17.9    1.62
+pushups                 14    1.0    0.5    0.0    0.0    0.5    0.38
+butt kickers            14    3.8    0.0    0.0    0.0    2.1    2.15
+quad stretch left       13    1.1    0.0    0.0    0.0    1.0    0.48
+quad stretch right      13    0.9    0.0    0.0    0.0    0.6    0.46
+armcrosschest left      13    0.5    0.0    0.0    0.0    0.0    0.36
+armcrosschest right     12    0.6    0.0    0.0    0.4    0.0    0.37
+toe touchers            12    1.2    0.0    0.0    0.0    0.0    0.32
+shoulder gators         10    0.7    0.0    0.0    0.0    0.0    0.29
+squats                   9    1.0    2.5    0.0    0.0    0.0    0.40
+mountain climbers        8    0.8    1.0    0.0    0.0    0.0    0.37
+boxing squat punches     8    1.3    3.1    0.0    0.4    0.0    1.06
+standing kicks           7    1.6    0.0    0.0    0.0    9.1    1.58
+squat kicks              7    1.1    2.0    0.0    0.0    5.5    1.35
+floor touches            6    6.4    4.6    0.0    0.0    0.0    1.55
+squat jumps              6    3.0    1.1    0.0    1.7    0.0    0.56
+quick feet               5    1.0    0.0    0.0    0.0    0.5    0.49
+lunge jumps              4    4.5    1.1    0.0    0.0    2.3    0.80
+walking lunges           4    1.6    1.1    0.0    0.0    0.8    0.49
+plank taps               4    0.8    0.8    0.0    0.0    0.5    0.77
+puddle jumps             3    3.2    0.0    0.0    1.1    0.6    1.48
+
+== TODAS, 10 leituras por segundo
+exercício                n   pulo  agach polich braços joelho energia
+jumping jacks           26    5.4    0.0    0.3    5.5    0.0    2.27
+good morning beginner   22    0.5    0.0    0.0    0.0    0.0    0.28
+air jump rope           18    8.4    0.0    0.0    0.0    0.0    1.52
+high knees              15    2.6    0.0    0.0    0.0   17.9    1.61
+pushups                 14    0.9    0.5    0.0    0.0    0.2    0.31
+butt kickers            14    3.9    0.0    0.0    0.0    2.1    2.10
+quad stretch left       13    1.1    0.0    0.0    0.0    1.0    0.43
+quad stretch right      13    0.9    0.0    0.0    0.0    0.6    0.43
+armcrosschest left      13    0.5    0.0    0.0    0.0    0.0    0.35
+armcrosschest right     12    0.5    0.0    0.0    0.4    0.0    0.31
+toe touchers            12    1.4    0.0    0.0    0.0    0.0    0.26
+shoulder gators         10    0.7    0.0    0.0    0.0    0.0    0.27
+squats                   9    1.0    2.0    0.0    0.0    0.0    0.39
+mountain climbers        8    0.6    1.0    0.0    0.0    0.0    0.34
+boxing squat punches     8    1.3    2.7    0.0    0.4    0.0    1.05
+standing kicks           7    1.2    0.0    0.0    0.0    9.1    1.68
+squat kicks              7    1.1    1.5    0.0    0.0    5.5    1.27
+floor touches            6    5.9    4.4    0.0    0.0    0.0    1.50
+squat jumps              6    2.4    1.1    0.0    1.7    0.0    0.56
+quick feet               5    0.6    0.0    0.0    0.0    0.0    0.45
+lunge jumps              4    5.3    1.1    0.0    0.0    2.1    0.83
+walking lunges           4    1.6    1.1    0.0    0.0    0.8    0.46
+plank taps               4    0.8    0.8    0.0    0.0    0.5    0.73
+puddle jumps             3    2.7    0.0    0.0    1.6    0.0    1.39
+
+== contagem ao vivo contra contagem com calma (todas as sessões)
+jumping jacks    detector polichinelo  30/s: 21 trechos,  336 repetições de referência, erro médio 5.1 por trecho (32 %), viés -5.0
+jumping jacks    detector polichinelo  15/s: 21 trechos,  336 repetições de referência, erro médio 5.5 por trecho (34 %), viés -5.4
+jumping jacks    detector polichinelo  10/s: 21 trechos,  336 repetições de referência, erro médio 5.5 por trecho (35 %), viés -5.4
+squats           detector agacho       30/s:  9 trechos,   63 repetições de referência, erro médio 2.4 por trecho (35 %), viés -2.4
+squats           detector agacho       15/s:  9 trechos,   63 repetições de referência, erro médio 2.7 por trecho (38 %), viés -2.7
+squats           detector agacho       10/s:  9 trechos,   63 repetições de referência, erro médio 3.1 por trecho (44 %), viés -3.1
+air jump rope    detector pulo         30/s: 18 trechos,  729 repetições de referência, erro médio 22.3 por trecho (55 %), viés -22.3
+air jump rope    detector pulo         15/s: 18 trechos,  729 repetições de referência, erro médio 22.4 por trecho (55 %), viés -22.4
+air jump rope    detector pulo         10/s: 18 trechos,  729 repetições de referência, erro médio 23.9 por trecho (59 %), viés -23.9
+squat jumps      detector agacho       30/s:  6 trechos,   56 repetições de referência, erro médio 6.2 por trecho (66 %), viés -6.2
+squat jumps      detector agacho       15/s:  6 trechos,   56 repetições de referência, erro médio 5.8 por trecho (62 %), viés -5.8
+squat jumps      detector agacho       10/s:  6 trechos,   56 repetições de referência, erro médio 5.8 por trecho (62 %), viés -5.8
+squat jumps      detector pulo         30/s:  6 trechos,   42 repetições de referência, erro médio 3.0 por trecho (43 %), viés -1.7
+squat jumps      detector pulo         15/s:  6 trechos,   42 repetições de referência, erro médio 2.3 por trecho (33 %), viés -1.3
+squat jumps      detector pulo         10/s:  6 trechos,   42 repetições de referência, erro médio 2.7 por trecho (38 %), viés -2.0
+energia > 0.6: agitados reconhecidos 85 % (88 trechos), calmos confundidos 26 % (73 trechos)
+energia > 0.8: agitados reconhecidos 83 % (88 trechos), calmos confundidos 8 % (73 trechos)
+energia > 1.0: agitados reconhecidos 80 % (88 trechos), calmos confundidos 3 % (73 trechos)
+energia > 1.2: agitados reconhecidos 67 % (88 trechos), calmos confundidos 0 % (73 trechos)

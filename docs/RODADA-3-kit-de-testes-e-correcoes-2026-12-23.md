@@ -65,8 +65,8 @@ kit). É o conserto mais barato para a pendência 19: os jogos não precisam tro
    para página externa em app. É a forma futura de ter ícone na TV sem loja.
 8. **Processador da TV:** fórum russo da LG diz Realtek K7Lp (4 núcleos Cortex-A55 a 1,3 GHz) para a linha UP77 de 2021.
    [2ª mão] A placa de vídeo o kit anota.
-9. **Samsung 2021/2022:** a tabela oficial parece dizer "WebRTC: não" para Tizen 6.0 e 6.5 (a leitura automática da
-   tabela perdeu o alinhamento das colunas; falta um humano olhar). Reforça o retransmissor como base.
+9. **Samsung 2021/2022:** ~~a tabela oficial parece dizer "WebRTC: não"~~ **Corrigido em 24/Dez/2026 (rodada 4, seção 5):**
+   olhada em captura de tela, a tabela diz WebRTC "Yes" para 2020 a 2026. O retransmissor continua sendo a base.
 
 ## 4. Correções à rodada 2
 
@@ -97,8 +97,8 @@ kit). É o conserto mais barato para a pendência 19: os jogos não precisam tro
 | Atraso do toque até a TV | filmagem com "Piscar a TV" |
 | O navegador da TV é mesmo Chromium 79 (há um relato de 87)? | primeira linha do resultado do kit |
 | Tempo até o descanso de tela | o kit anota; ou o dono cronometra |
-| O que vai nos 90 bytes de métricas | ninguém ainda; exige abrir o pacote |
-| Tabela de WebRTC da Samsung | uma pessoa olhando a página |
+| O que vai nos 90 bytes de métricas | respondido na rodada 4, seção 4 |
+| Tabela de WebRTC da Samsung | respondido na rodada 4, seção 5 |
 
 ## 6. Fontes desta rodada
 
