@@ -54,6 +54,9 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 
 ## Histórico das entregas
 
+- **28/Dez/2026 (terceira entrega):** "Inclina!" 0.1.1 depois da primeira medição num celular (folga 3°, cheio 13°; régua do
+  corpo consertada); prompt para o jogo 3D em `docs/PROMPT-jogo-3d-com-o-corpo-2026-12-28.md`.
+
 - **28/Dez/2026 (segunda entrega):** protótipo "Inclina!" publicado em `FeatureTesting/camtv-inclina/` (um aparelho só: inclinar,
   pular e agachar, com medição guiada), ensaiado em laboratório; item 39. Nenhum código do motor.
 
