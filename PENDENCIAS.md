@@ -8,6 +8,7 @@ As seções citadas são do relatório `docs/RELATORIO-motor-de-pose-TV-LG-2026-
 relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`. "Rodada 3" é
 `docs/RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md` (kit de testes, guia da TV e correções; onde discordar da rodada 2, vale a 3).
 "Rodada 4" é `docs/RODADA-4-movimentos-salas-e-correcoes-2026-12-24.md` (movimentos medidos, conserto das salas, correções; vale sobre a 3).
+"Rodada 5" é `docs/RODADA-5-jogo-com-o-corpo-numa-tela-so-2026-12-28.md` (jogo com o corpo num aparelho só, câmera nos artefatos, inclinar como controle).
 
 | # | Pendência | Origem | Situação |
 |---|---|---|---|
@@ -46,8 +47,14 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 | 33 | **Detectores de gesto do motor:** começar pelas regras medidas (régua pelo maior tronco recente, chão medido, pulo, agachar, joelho alto, braços para cima, energia com limite 1,0) e 15 leituras por segundo como piso | Rodada 4, seção 2 | 🟡 aberta |
 | 34 | **Contar repetições** pede outra técnica (picos do sinal com pequeno atraso); o detector ao vivo erra de 13 % a 55 % | Rodada 4, seção 2 | 🟡 aberta |
 | 35 | **Repetir a medição com criança e em casa**, com gravações de pontos feitas pelo kit; e fazer a versão em JavaScript do reprodutor (completa o item 24) | Rodada 4, seção 2 | 🟡 aberta |
+| 36 | **Modo "tela com câmera":** o mesmo aparelho lê o corpo e desenha, sem `sala` (notebook no HDMI, computador de estande). Decidir se entra na interface 1.0 | Rodada 5, seção 3.1 | 🟡 aberta (decisão do dono) |
+| 37 | **Gesto "inclinar" no motor:** ângulo do tronco, folga de 5°, calibração parada, trava de leitura inválida, escolher uma pessoa só | Rodada 5, seção 3.2 | 🟡 aberta |
+| 38 | **Ideia de negócio: jogo de marca para estande, controlado pelo corpo.** Linha de produto nova; só ideia, nada decidido | Rodada 5, seção 4 | 🟡 aberta (decisão do dono) |
 
 ## Histórico das entregas
+
+- **28/Dez/2026:** rodada 5: pesquisa do caso "jogo com o corpo numa tela só" (câmera nos artefatos do Claude, o jogo de
+  snowboard, inclinar como controle medido, a pegadinha do pen drive, mercado de estande); itens 36 a 38.
 
 - **24/Dez/2026:** rodada 4: movimentos de jogo medidos em 48 gravações públicas, conserto das salas dos jogos para a TV de
   2021 (proposta testada), métricas da biblioteca de visão abertas, correção da Samsung, kit 0.2.0 com rosto e mãos; itens 32 a 35.
