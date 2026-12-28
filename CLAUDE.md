@@ -6,6 +6,7 @@
   A segunda pesquisa (23/Dez/2026) está em `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
   Kit de testes da fase 0 e correções: `docs/RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md` (vale sobre a rodada 2).
   Movimentos medidos e conserto das salas: `docs/RODADA-4-movimentos-salas-e-correcoes-2026-12-24.md` (vale sobre a 3).
+  Jogo com o corpo num aparelho só e câmera nos artefatos: `docs/RODADA-5-jogo-com-o-corpo-numa-tela-so-2026-12-28.md`.
 - **Estado em 19/Nov/2026:** só documentação. **Nenhum código do motor existe.** A estrutura de pastas e a interface
   do `ARQUITETURA.md` foram **aprovadas pelo dono em 19/Nov/2026**. Próximo passo: `PENDENCIAS.md` #2.
 - O dono (Marcelo) não é desenvolvedor: responda em português simples, passo a passo.

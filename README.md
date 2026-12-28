@@ -14,6 +14,7 @@ uma segunda tela. Não pertence a nenhum app. Cada app (RiseONE, Bolinho de Chuv
 | A segunda pesquisa (rosto, braços e gestos, espelhamento, aparelhos de TV, uso de IA, mercado e lei), com testes de laboratório | [`docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`](docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md) |
 | O kit de testes da fase 0, o guia prático da TV e as correções da segunda pesquisa | [`docs/RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md`](docs/RODADA-3-kit-de-testes-e-correcoes-2026-12-23.md) |
 | Movimentos de jogo medidos em vídeos reais, conserto das salas na TV de 2021 e correções | [`docs/RODADA-4-movimentos-salas-e-correcoes-2026-12-24.md`](docs/RODADA-4-movimentos-salas-e-correcoes-2026-12-24.md) |
+| Jogo com o corpo num aparelho só (o caso "jogo de estande"), câmera nos artefatos e inclinar como controle | [`docs/RODADA-5-jogo-com-o-corpo-numa-tela-so-2026-12-28.md`](docs/RODADA-5-jogo-com-o-corpo-numa-tela-so-2026-12-28.md) |
 | A proposta de arquitetura, de pastas e de interface | [`ARQUITETURA.md`](ARQUITETURA.md) |
 | O que falta decidir e fazer | [`PENDENCIAS.md`](PENDENCIAS.md) |
 | De quem são as ideias e bibliotecas | [`CREDITOS.md`](CREDITOS.md) |
