@@ -50,8 +50,12 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 | 36 | **Modo "tela com câmera":** o mesmo aparelho lê o corpo e desenha, sem `sala` (notebook no HDMI, computador de estande). Decidir se entra na interface 1.0 | Rodada 5, seção 3.1 | 🟡 aberta (decisão do dono) |
 | 37 | **Gesto "inclinar" no motor:** ângulo do tronco, folga de 5°, calibração parada, trava de leitura inválida, escolher uma pessoa só | Rodada 5, seção 3.2 | 🟡 aberta |
 | 38 | **Ideia de negócio: jogo de marca para estande, controlado pelo corpo.** Linha de produto nova; só ideia, nada decidido | Rodada 5, seção 4 | 🟡 aberta (decisão do dono) |
+| 39 | **Rodar o protótipo "Inclina!" no celular** (`FeatureTesting/camtv-inclina/`): jogar, fazer a medição guiada e colar o relatório na conversa. Com os números, afinar folga, direção cheia, pulo e agachamento, e só então pedir o visual ao Motor PIXEL | Rodada 5; README do protótipo | 🟡 aberta (dono) |
 
 ## Histórico das entregas
+
+- **28/Dez/2026 (segunda entrega):** protótipo "Inclina!" publicado em `FeatureTesting/camtv-inclina/` (um aparelho só: inclinar,
+  pular e agachar, com medição guiada), ensaiado em laboratório; item 39. Nenhum código do motor.
 
 - **28/Dez/2026:** rodada 5: pesquisa do caso "jogo com o corpo numa tela só" (câmera nos artefatos do Claude, o jogo de
   snowboard, inclinar como controle medido, a pegadinha do pen drive, mercado de estande); itens 36 a 38.
