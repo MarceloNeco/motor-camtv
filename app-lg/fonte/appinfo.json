@@ -1,0 +1,13 @@
+{
+  "id": "br.com.solverone.tv",
+  "version": "0.1.0",
+  "vendor": "SolverONE",
+  "type": "web",
+  "main": "index.html",
+  "title": "SolverONE",
+  "icon": "icone.png",
+  "largeIcon": "icone-grande.png",
+  "bgColor": "#0b1026",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": false
+}

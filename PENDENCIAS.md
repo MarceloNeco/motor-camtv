@@ -51,8 +51,13 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 | 37 | **Gesto "inclinar" no motor:** ângulo do tronco, folga de 5°, calibração parada, trava de leitura inválida, escolher uma pessoa só | Rodada 5, seção 3.2 | 🟡 aberta |
 | 38 | **Ideia de negócio: jogo de marca para estande, controlado pelo corpo.** Linha de produto nova; só ideia, nada decidido | Rodada 5, seção 4 | 🟡 aberta (decisão do dono) |
 | 39 | **Rodar o protótipo "Inclina!" no celular** (`FeatureTesting/camtv-inclina/`): jogar, fazer a medição guiada e colar o relatório na conversa. Com os números, afinar folga, direção cheia, pulo e agachamento, e só então pedir o visual ao Motor PIXEL | Rodada 5; README do protótipo | 🟡 aberta (dono) |
+| 40 | **Instalar o aplicativo da TV LG** (`app-lg/`, versão 0.1.0) na TV e dizer se o menu abre e as setas funcionam | `app-lg/README.md` | 🟡 aberta (dono) |
+| 41 | **Botão "transmitir" (Google Cast)** como opção do motor: o celular toca no ícone e o jogo abre na TV sem código. Só funciona em Chromecast, Google TV ou TV com Chromecast embutido (a LG de 2021 do dono não tem). Exige cadastro de desenvolvedor na Google (taxa única) e registro do receptor: regra zero antes de começar | Rodadas 2 e 3 | 🟡 aberta (decisão do dono) |
 
 ## Histórico das entregas
+
+- **29/Dez/2026:** primeiro código do repositório fora do motor: `app-lg/`, aplicativo de TV LG com o menu dos jogos
+  (0.1.0, ensaiado no Chromium 79, não instalado em TV); itens 40 e 41.
 
 - **28/Dez/2026 (terceira entrega):** "Inclina!" 0.1.1 depois da primeira medição num celular (folga 3°, cheio 13°; régua do
   corpo consertada); prompt para o jogo 3D em `docs/PROMPT-jogo-3d-com-o-corpo-2026-12-28.md`.
