@@ -1,7 +1,8 @@
 # Continuar aqui — passagem de 30/Dez/2026
 
 Para a conversa nova (outra conta do Claude) que assume o **motor de câmera e TV** (`MarceloNeco/motor-camtv`).
-Leia este arquivo inteiro e o `CLAUDE.md`. O resto só quando a tarefa pedir.
+Leia este arquivo inteiro e o `CLAUDE.md`. Se tiver acesso ao repositório privado `frentes`, leia também
+`passagens/camtv.md`, que junta as duas conversas deste assunto. O resto só quando a tarefa pedir.
 
 ## Como falar com o dono
 
@@ -39,7 +40,9 @@ O que olhar: pulo 5 de 5, agachamento 3 de 3, braço 5 de 5. As cinco medições
 
 Limites em uso (`LIM`, no topo do `jogo.js`): folga 3°, direção cheia 10°, pulo 0,12, agachamento 0,28, braço 0,3.
 Dúvidas abertas: a queda de um pulo pode contar como agachamento (se acontecer, subir o limite do agachamento); o alvo
-do centro não mede nada, porque a folga segura a bolinha no meio (o dono notou). Duas pessoas juntas nunca foi medido.
+do centro não mede nada, porque a folga segura a bolinha no meio (o dono notou). Punho
+que pisca na leitura conta como vários braços (achado da conversa do Slide, conserto ainda não feito aqui). Duas pessoas
+juntas, medido pela conversa do `kids`: a biblioteca vê as duas em 28 % das leituras; um leitor por metade da imagem, 94 %.
 
 ## Tarefa B — instalar o aplicativo na TV LG
 
@@ -65,8 +68,9 @@ Na TV, abrir o aplicativo **Developer Mode** e deixar ligado (se a sessão vence
 
 **O IP e a passphrase são digitados só no computador: nunca na conversa nem no repositório, que é público.**
 Conferir depois: o menu abre? As setas e o OK funcionam? O Voltar volta? Os jogos abrem?
-Limite: no modo desenvolvedor o aplicativo some quando a sessão vence. Os jogos com sala (Bagunçolândia, Dança na Sala)
-ainda dão erro nessa TV por causa da biblioteca antiga: é a pendência 32, da conversa do `kids`.
+Limite: no modo desenvolvedor o aplicativo some quando a sessão vence. As salas da Bagunçolândia e da Dança
+na Sala já abrem no Chromium 79 de laboratório (conversa do `kids`, 28/Dez); na TV de verdade falta confirmar.
+Aproveite para medir em quanto tempo a TV liga o descanso de tela com o menu parado (item 29).
 
 ## Tarefa C — botão "transmitir" (Chromecast)
 
