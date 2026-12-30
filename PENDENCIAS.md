@@ -56,6 +56,9 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 
 ## Histórico das entregas
 
+- **30/Dez/2026:** `CONTINUAR-AQUI.md`, a passagem para a outra conta do Claude (estado, testes do dono e passo a passo).
+  O teste do botão "transmitir" (item 41, com o "pode" do dono) está em `FeatureTesting/camtv-cast/`.
+
 - **29/Dez/2026:** primeiro código do repositório fora do motor: `app-lg/`, aplicativo de TV LG com o menu dos jogos
   (0.1.0, ensaiado no Chromium 79, não instalado em TV); itens 40 e 41.
 
