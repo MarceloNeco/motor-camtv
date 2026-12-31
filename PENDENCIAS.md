@@ -68,6 +68,8 @@ relatório `docs/RELATORIO-rodada-2-TV-rosto-gestos-espelhamento-2026-12-23.md`.
 - **28/Dez/2026 (segunda entrega):** protótipo "Inclina!" publicado em `FeatureTesting/camtv-inclina/` (um aparelho só: inclinar,
   pular e agachar, com medição guiada), ensaiado em laboratório; item 39. Nenhum código do motor.
 
+- **31/Dez/2026:** só registro (documentos): o teste de 30/Dez/2026 na TV LG de verdade entrou no `CONTINUAR-AQUI.md`. O aplicativo 0.1.0 instalou e abriu, setas e OK funcionam (item 40: falta o Voltar, cada jogo e o caminho da instalação); o kit 0.2.0 rodou na TV e no celular (item 30: falta o teste de 5 minutos e repetir o 3b com o kit 0.2.1); o canal direto celular-TV não abriu e o retransmissor foi bem. Relato de outra conversa, uma rodada só. Nenhum código mudou.
+
 - **28/Dez/2026:** rodada 5: pesquisa do caso "jogo com o corpo numa tela só" (câmera nos artefatos do Claude, o jogo de
   snowboard, inclinar como controle medido, a pegadinha do pen drive, mercado de estande); itens 36 a 38.
 
