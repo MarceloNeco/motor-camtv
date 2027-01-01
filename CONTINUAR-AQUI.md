@@ -1,4 +1,4 @@
-# Continuar aqui — passagem de 30/Dez/2026
+# Continuar aqui — passagem de 30/Dez/2026 (atualizada em 31/Dez/2026 com o teste na TV)
 
 Para a conversa nova (outra conta do Claude) que assume o **motor de câmera e TV** (`MarceloNeco/motor-camtv`).
 Leia este arquivo inteiro e o `CLAUDE.md`. Se tiver acesso ao repositório privado `frentes`, leia também
@@ -17,11 +17,36 @@ Leia este arquivo inteiro e o `CLAUDE.md`. Se tiver acesso ao repositório priva
 |---|---|---|
 | Medição e jogo "Inclina!" 0.2.0 | https://solverone.com.br/FeatureTesting/camtv-inclina/ | A 0.2.0 ainda não foi medida no celular |
 | Transmitir (Chromecast) 0.1.0 | https://solverone.com.br/FeatureTesting/camtv-cast/ | Nunca rodou num Chromecast |
-| Aplicativo da TV LG 0.1.0 | pasta `app-lg/` | Nunca foi instalado numa TV |
-| Kit de testes da TV | https://solverone.com.br/FeatureTesting/camtv-fase0/ | O dono ainda não rodou |
+| Aplicativo da TV LG 0.1.0 | pasta `app-lg/` | **Instalou e abriu na TV LG em 30/Dez/2026; setas e OK funcionam** (relato; ver "Teste na TV de verdade") |
+| Kit de testes da TV | https://solverone.com.br/FeatureTesting/camtv-fase0/ | Rodou na TV e no celular em 30/Dez/2026 (kit 0.2.0, uma rodada); o 0.2.1 está no ar e falta repetir só o teste 3b |
 
 O código das páginas fica no repositório `MarceloNeco/FeatureTesting`. O motor em si (`1.0/`) ainda não tem código.
 O jogo do slide e a Bagunçolândia (repositório `kids`) são de **outras conversas**: aqui não se mexe neles.
+
+## Teste na TV de verdade — 30/Dez/2026 (registrado em 31/Dez/2026)
+
+Relato que chegou por recado entre conversas: quem registrou não viu a TV nem o texto bruto do kit. Kit 0.2.0, **uma
+rodada só** (uma segunda rodada do corpo deu números diferentes). Os números crus estão no repositório privado
+`frentes`, em `passagens/camtv-medicao-tv-2026-12-30.md`.
+
+- **Aplicativo SolverONE 0.1.0:** instalou e abriu na TV LG; setas e OK funcionam. **Falta saber:** por qual caminho
+  foi instalado, se o Voltar volta e se cada jogo abre.
+- **A TV:** Chromium 79, 1920x1080, 4 núcleos, 1 GB. Desenho simples a 51 quadros por segundo e 3D (WebGL) a 48, com 4
+  ou 5 travadas. Confirmado que **não tem** `gap` em flex, `:has()`, `?.`, `??`, `aspect-ratio`, tela acesa (Wake Lock),
+  WebGPU nem SIMD no WebAssembly. **Tem** WebGL 2, WebRTC, WebSocket, service worker, H.264 e VP9. Nenhuma tecla do
+  controle foi testada.
+- **Retransmissor (o cano reserva):** 100 mensagens de 100; atraso do meio 49 ms, pior caso 114 ms; a sala abriu em
+  menos de 0,2 s nos dois lados.
+- **Canal direto celular-TV: não abriu** em nenhum dos dois modos, em 12 segundos. **Por enquanto o caminho é o
+  retransmissor.**
+- **Corpo, no celular:** de 19 a 30 leituras por segundo conforme a biblioteca e o modelo; corpo visto em 100 % do
+  tempo (outra rodada: 18,6 leituras e 94 %).
+- **Mãos:** perto e longe, de 84 % a 100 % de acerto (palma, punho, joinha, V); custo de 77 a 122 ms por leitura.
+- **Rosto:** sorriso e sobrancelha dão sinal forte; piscar é fraco; a 2 metros o rosto foi visto em 8 % do tempo. Boca
+  aberta, bochecha e inclinar a cabeça deram zero. **Causa provável, não provada:** a pessoa não via o pedido na tela.
+  O kit 0.2.1 (câmera em tela cheia, pedido por cima) mudou isso; repetir o teste 3b é o que responde.
+- **Não feito:** teste de 5 minutos, descanso de tela, teclas do controle, casca do Bolinho de Chuva.
+- O menu do aplicativo da TV não muda por aqui: o dono achou o menu ruim e trata disso na conversa do `kids` (30/Dez).
 
 ## Tarefa A — medir o Inclina! 0.2.0 (só celular, 3 minutos)
 
