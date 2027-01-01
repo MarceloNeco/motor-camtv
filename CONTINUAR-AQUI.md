@@ -43,8 +43,8 @@ rodada só** (uma segunda rodada do corpo deu números diferentes). Os números 
   tempo (outra rodada: 18,6 leituras e 94 %).
 - **Mãos:** perto e longe, de 84 % a 100 % de acerto (palma, punho, joinha, V); custo de 77 a 122 ms por leitura.
 - **Rosto:** sorriso e sobrancelha dão sinal forte; piscar é fraco; a 2 metros o rosto foi visto em 8 % do tempo. Boca
-  aberta, bochecha e inclinar a cabeça deram zero **porque a pessoa não via o pedido na tela**: o kit 0.2.1 (câmera em
-  tela cheia com o pedido por cima) conserta isso e só o teste 3b precisa ser repetido.
+  aberta, bochecha e inclinar a cabeça deram zero. **Causa provável, não provada:** a pessoa não via o pedido na tela.
+  O kit 0.2.1 (câmera em tela cheia, pedido por cima) mudou isso; repetir o teste 3b é o que responde.
 - **Não feito:** teste de 5 minutos, descanso de tela, teclas do controle, casca do Bolinho de Chuva.
 - O menu do aplicativo da TV não muda por aqui: o dono achou o menu ruim e trata disso na conversa do `kids` (30/Dez).
 
